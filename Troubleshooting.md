@@ -25,8 +25,8 @@ counts. Clearing site data resets saved positions.
 ## Installation or offline mode fails
 
 Use HTTPS (localhost is the development exception), inspect manifest and service-worker errors,
-and reload after deployment. Custom deployments are affected by the current `/Granthalay` path
-assumption. Clear only Cache Storage—not all site data—if preserving books matters.
+and reload after deployment. Confirm the build used the intended base path. Clear only Cache
+Storage—not all site data—if preserving books matters.
 
 ## Development checks fail
 

@@ -16,8 +16,9 @@ docker build -t granthalay:local .
 docker run --rm -p 8080:80 granthalay:local
 ```
 
-The manifest and service worker currently contain explicit `/Granthalay/` paths. Root-path or
-renamed deployments must verify installation and offline navigation.
+The web manifest is generated from SvelteKit's configured base path, and the service worker derives
+that base from its deployed URL. `bun run verify:build` checks both root hosting and the official
+`/Granthalay/` GitHub Pages path, including manifest links and offline fallbacks.
 
 ## Future backend deployment
 

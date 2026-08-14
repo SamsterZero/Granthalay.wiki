@@ -17,7 +17,7 @@ Granthalay accepts standard EPUB archives and currently handles:
 - Search, bookmarks, annotations, appearance controls, synchronization, catalogs, library export,
   and PDF support are not currently implemented.
 - Duplicate imports are not detected.
-- PWA paths currently assume the `/Granthalay` GitHub Pages deployment.
+- The PWA supports root hosting and the official `/Granthalay/` GitHub Pages deployment.
 
 For a rendering report, use a public-domain or minimal reproduction. Include the browser, operating
 system, EPUB version, fixed/reflowable layout, and screenshots. Never upload a copyrighted EPUB.
