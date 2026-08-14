@@ -19,5 +19,9 @@ Granthalay accepts standard EPUB archives and currently handles:
 - Duplicate imports are not detected.
 - The PWA supports root hosting and the official `/Granthalay/` GitHub Pages deployment.
 
+Automated fixtures cover representative EPUB 2 and EPUB 3 structures, navigation, spine order,
+internal CSS, raster and SVG resources, and malformed archives. They are a regression baseline,
+not a complete EPUB conformance suite.
+
 For a rendering report, use a public-domain or minimal reproduction. Include the browser, operating
 system, EPUB version, fixed/reflowable layout, and screenshots. Never upload a copyrighted EPUB.
