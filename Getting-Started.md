@@ -1,0 +1,34 @@
+# Getting Started
+
+## Use the hosted reader
+
+Open [Granthalay](https://samsterzero.github.io/Granthalay/) in a current browser. No account is
+required for the current reader.
+
+## Add a book
+
+1. Open the library.
+2. Choose the add/import control.
+3. Select a valid `.epub` file.
+4. Wait while Granthalay extracts its title and cover locally.
+5. Open the book to see its details and chapters.
+
+The file is not uploaded by Granthalay. It is stored in IndexedDB for this exact browser profile
+and site origin.
+
+## Organize the library
+
+Choose list, compact-grid, or comfortable-grid view. Your view and theme preference persist in
+this browser. Removing a book deletes its library entry but never deletes the original file on
+your device.
+
+## Install the app
+
+Use Granthalay's install action or your browser's **Install app** / **Add to Home Screen** command.
+Installation requires browser PWA support and HTTPS. See [Deployment and PWA](Deployment-and-PWA)
+for current path limitations.
+
+## Back up your books
+
+Keep the original EPUB files. Granthalay currently has no library export or cloud recovery, and
+clearing site data removes locally stored books and reading positions.
