@@ -31,5 +31,7 @@ EPUB archives, markup, and styles are untrusted input. Granthalay filters markup
 not an antivirus guarantee. Report suspected sanitizer bypasses privately through the repository's
 [security policy](https://github.com/SamsterZero/Granthalay/security/policy).
 
-Future accounts and bookstore services must remain optional for importing and reading personal
-EPUBs. Reading history should remain local unless a user explicitly enables synchronization.
+Future email/password accounts and bookstore services remain optional for importing and reading
+personal EPUBs. Passwords must be hashed, sessions revocable, and reset links single-use and
+short-lived. Reading history remains local unless a user explicitly enables synchronization;
+payment details remain with the payment provider.

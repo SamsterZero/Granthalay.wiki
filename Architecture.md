@@ -22,14 +22,25 @@ flowchart LR
 
 ## Planned evolution
 
-Granthalay will evolve in this repository into one modular monolith. Planned modules include
-Reader, Library, Identity, Catalog, Commerce, Entitlements, Content, Notification, Publisher,
-Administration, and Audit.
+One repository will produce two independently deployed artifacts:
 
-The first server version should remain one deployable application and one database. Each module
-owns its tables and exposes explicit APIs; modules must not write each other's tables. In-process
-events and a transactional outbox should precede external message brokers. Payment, email, and
-object-storage providers belong behind replaceable adapters.
+```mermaid
+flowchart LR
+  PWA[Static PWA on GitHub Pages] -->|HTTPS API| API[Modular backend]
+  PWA --> Local[(IndexedDB)]
+  API --> DB[(Database)]
+  API --> Books[(Book object storage)]
+  API --> Providers[Payment and email providers]
+```
+
+The PWA owns Reader and local Library behavior. The backend owns Accounts, Catalog, Content,
+Commerce, Entitlements, Notification, Publisher, Administration, and Audit modules.
+
+The backend starts as one deployable and database. Modules own their data and expose explicit
+internal APIs; providers stay behind adapters. The PWA uses a versioned HTTPS API with an explicit
+GitHub Pages CORS origin. Accounts use email/password authentication, short-lived JWT access
+tokens, and revocable refresh sessions. Purchased files require an entitlement check and are
+never bundled into the static site.
 
 Anonymous local importing and reading remain permanent capabilities. The server transition is
-future work represented by milestones `v1.1.0` through `v1.4.0`.
+future work represented by milestones `v0.4.0` through `v1.0.0`.

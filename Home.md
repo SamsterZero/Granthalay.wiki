@@ -16,9 +16,10 @@ server-side library, or reading telemetry.
 
 ## Current status
 
-Granthalay currently runs as a browser-only static application. The long-term direction is a
-single-repository modular monolith that adds optional accounts and a commercial bookstore while
-preserving anonymous, local reading. That future architecture is planned, not yet implemented.
+Granthalay currently runs as a browser-only static application. It will remain an installable PWA
+deployed to GitHub Pages while a separately hosted modular backend adds optional accounts and a
+commercial bookstore. Both artifacts are developed in this repository, and anonymous local
+reading remains independent of the backend. That future architecture is planned, not implemented.
 
 ## Canonical documentation
 

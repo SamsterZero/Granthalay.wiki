@@ -19,9 +19,9 @@ docker run --rm -p 8080:80 granthalay:local
 The manifest and service worker currently contain explicit `/Granthalay/` paths. Root-path or
 renamed deployments must verify installation and offline navigation.
 
-## Future server deployment
+## Future backend deployment
 
-The planned modular-monolith bookstore will require a server adapter, relational database,
-migrations, secret management, object storage, background work, backups, health checks, and
-operational documentation. Static GitHub Pages will remain useful for the anonymous reader only if
-the architecture preserves a separately deployable static shell.
+The PWA remains a static GitHub Pages deployment when the bookstore launches. A separately hosted
+backend will provide the API, relational database, migrations, secrets, object storage, background
+work, backups, and health checks. Its CORS policy allows configured PWA origins. The public API URL
+may enter the static build; credentials and provider secrets must not.
