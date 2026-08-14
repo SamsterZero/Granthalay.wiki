@@ -35,3 +35,11 @@ Future email/password accounts and bookstore services remain optional for import
 personal EPUBs. Passwords must be hashed, sessions revocable, and reset links single-use and
 short-lived. Reading history remains local unless a user explicitly enables synchronization;
 payment details remain with the payment provider.
+
+## Diagnostics
+
+Pino logs use allow-listed fields and redact credentials, tokens, email addresses, book content,
+reading activity, and payment data. Sentry remains disabled unless explicitly configured. Before
+activation, deployments must scrub events, disable session replay, minimize sampling, and document
+consent and retention. EPUB files, chapter text, library metadata, request bodies, authorization
+headers, and log payloads must never be attached to Sentry events.

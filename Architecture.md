@@ -42,5 +42,9 @@ GitHub Pages CORS origin. Accounts use email/password authentication, short-live
 tokens, and revocable refresh sessions. Purchased files require an entitlement check and are
 never bundled into the static site.
 
+Zod validates shared runtime contracts. Pino provides redacted structured backend logs. Sentry is
+an optional diagnostics adapter, disabled unless configured and supplied only scrubbed errors.
+Installing these packages does not enable logging or telemetry by itself.
+
 Anonymous local importing and reading remain permanent capabilities. The server transition is
 future work represented by milestones `v0.4.0` through `v1.0.0`.

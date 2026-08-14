@@ -1,7 +1,7 @@
 # Development
 
-Granthalay uses SvelteKit 2, Svelte 5 runes, TypeScript, Tailwind CSS 4, JSZip, and `sanitize-html`.
-The current application builds as a static site.
+Granthalay uses SvelteKit 2, Svelte 5 runes, TypeScript, Tailwind CSS 4, JSZip, `sanitize-html`, and
+Zod. The current application builds as a static site.
 
 ```sh
 bun install
@@ -21,6 +21,10 @@ Useful commands:
 Treat EPUB content as hostile input. Keep sanitization in the parse path, normalize archive paths,
 revoke object URLs, and never render unsanitized HTML. Storage changes must upgrade existing
 IndexedDB data safely.
+
+Use Zod at untrusted configuration and API boundaries. Pino is reserved for structured backend
+logs and must not enter the PWA bundle. Sentry is optional and must follow the privacy rules in
+[Data and Privacy](Data-and-Privacy).
 
 Read the repository's [contribution guide](https://github.com/SamsterZero/Granthalay/blob/main/CONTRIBUTING.md)
 and [project guide](https://github.com/SamsterZero/Granthalay/blob/main/PROJECT.md) before making

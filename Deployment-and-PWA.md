@@ -25,3 +25,7 @@ The PWA remains a static GitHub Pages deployment when the bookstore launches. A 
 backend will provide the API, relational database, migrations, secrets, object storage, background
 work, backups, and health checks. Its CORS policy allows configured PWA origins. The public API URL
 may enter the static build; credentials and provider secrets must not.
+
+Zod requires no service. Pino writes structured backend logs to standard output. Sentry DSNs and
+release identifiers are deployment configuration; Sentry remains inactive until initialization is
+deliberately added and reviewed against the privacy policy.
