@@ -21,8 +21,9 @@ Storage contains application assets and successful GET responses handled by the 
 - Clearing site data removes the library and progress.
 - Granthalay does not currently export, synchronize, or recover a library.
 - Duplicate imports are allowed.
-- Book deletion currently leaves the corresponding raw `bookContents` value until site data is
-  cleared; this is tracked for correction.
+
+Deleting an imported book removes its metadata and original EPUB bytes in one IndexedDB
+transaction, so either both deletions commit or neither does.
 
 ## Untrusted publications
 
