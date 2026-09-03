@@ -28,6 +28,12 @@ Use Granthalay's install action or your browser's **Install app** / **Add to Hom
 Installation requires browser PWA support and HTTPS. See [Deployment and PWA](Deployment-and-PWA)
 for current path limitations.
 
+## Keep notes while reading
+
+The reader can save bookmarks and selected-text highlights locally. Use the annotations button in
+the reader header to return to or remove them. See [Reading Books](Reading-Books#bookmarks-and-highlights)
+for the complete interaction and storage behavior.
+
 ## Back up your books
 
 Keep the original EPUB files. Granthalay currently has no library export or cloud recovery, and

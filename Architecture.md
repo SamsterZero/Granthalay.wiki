@@ -17,6 +17,8 @@ flowchart LR
 
 - `src/lib/epub/engine.ts` owns ZIP, OPF, navigation, CSS, resources, and sanitization.
 - `src/lib/db.ts` owns native IndexedDB access.
+- Versioned annotation records use chapter hrefs, normalized progressions, and text-quote selectors
+  so bookmarks and highlights do not depend on rendered page numbers.
 - Library, details, and reader routes own their corresponding UI workflows.
 - `src/service-worker.ts` owns application caching and navigation fallback.
 

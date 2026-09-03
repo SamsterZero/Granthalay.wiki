@@ -14,8 +14,10 @@ Granthalay accepts standard EPUB archives and currently handles:
   metadata, and complex publisher CSS may not render correctly.
 - Chapter-count-based layout detection can misclassify some books.
 - Page counts are viewport-dependent estimates.
-- Search, bookmarks, annotations, appearance controls, synchronization, catalogs, library export,
-  and PDF support are not currently implemented.
+- Search, annotation synchronization, catalogs, library export, and PDF support are not currently
+  implemented.
+- Highlight restoration depends on matching selected text and nearby context. A substantially
+  changed edition may leave a highlight unresolved rather than attaching it to unrelated text.
 - Duplicate imports are not detected.
 - The PWA supports root hosting and the official `/Granthalay/` GitHub Pages deployment.
 

@@ -22,6 +22,13 @@ full book.
 Pagination depends on the viewport and measured content. Resizing or rotating can alter page
 counts. Clearing site data resets saved positions.
 
+## A highlight is missing or opens near the wrong passage
+
+Use the same browser profile and site origin where the highlight was created. Granthalay restores
+highlights by matching the selected quote and nearby context; a substantially different edition may
+no longer contain that text. The annotation remains in **Bookmarks and highlights** so it can be
+reviewed or removed. Clearing site data or deleting the imported book removes its annotations.
+
 ## Installation or offline mode fails
 
 Use HTTPS (localhost is the development exception), inspect manifest and service-worker errors,

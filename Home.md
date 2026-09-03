@@ -4,6 +4,10 @@ Granthalay is a private, local-first EPUB library and reader built with SvelteKi
 Imported books are parsed and stored in your browser; the current application has no account,
 server-side library, or reading telemetry.
 
+The reader supports responsive pagination, reading preferences, internal EPUB links, and
+device-local bookmarks and text highlights. These features continue to work without an account or
+application backend.
+
 ## Start here
 
 - **New reader:** [Getting Started](Getting-Started) and [Reading Books](Reading-Books)
