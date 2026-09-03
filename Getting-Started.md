@@ -40,7 +40,8 @@ The bottom app bar has **Library**, **Annotations**, and **Settings** destinatio
 a dedicated responsive page of saved bookmarks and highlights across every local book. Filter the
 page by annotation type, open a selected passage in the reader, or remove it. Settings opens the
 global reading defaults in a responsive phone, tablet, and desktop layout. The shared bottom app bar
-remains available on Library, Annotations, and Settings.
+remains available on Library, Annotations, and Settings. A settings menu provides section navigation
+on phones and tablets; the same categories appear in a persistent sidebar on desktop.
 
 ## Back up your books
 
