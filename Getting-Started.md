@@ -36,6 +36,10 @@ tab to return to or remove saved items. See
 [Reading Books](Reading-Books#bookmarks-and-highlights) for the complete interaction and storage
 behavior.
 
+The library bottom app bar also has an **Annotations** destination. It shows saved bookmarks and
+highlights across every local book, identifies the book for each item, and opens the selected passage
+in the reader.
+
 ## Back up your books
 
 Keep the original EPUB files. Granthalay currently has no library export or cloud recovery, and
