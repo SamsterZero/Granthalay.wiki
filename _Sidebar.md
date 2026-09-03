@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 - [Reading Books](Reading-Books)
 - [Data and Privacy](Data-and-Privacy)
+- [Terms of Usage](Terms-of-Use)
 - [Compatibility](Compatibility)
 - [Troubleshooting](Troubleshooting)
 

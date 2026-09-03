@@ -13,6 +13,7 @@ application backend.
 - **New reader:** [Getting Started](Getting-Started) and [Reading Books](Reading-Books)
 - **Having trouble:** [Troubleshooting](Troubleshooting)
 - **Privacy questions:** [Data and Privacy](Data-and-Privacy)
+- **Usage terms:** [Terms of Usage](Terms-of-Use)
 - **EPUB rendering:** [Compatibility](Compatibility)
 - **Contributing:** [Development](Development) and [Architecture](Architecture)
 - **Hosting Granthalay:** [Deployment and PWA](Deployment-and-PWA)
