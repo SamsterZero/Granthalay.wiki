@@ -26,8 +26,9 @@ counts. Clearing site data resets saved positions.
 
 Use the same browser profile and site origin where the highlight was created. Granthalay restores
 highlights by matching the selected quote and nearby context; a substantially different edition may
-no longer contain that text. The annotation remains in **Bookmarks and highlights** so it can be
-reviewed or removed. Clearing site data or deleting the imported book removes its annotations.
+no longer contain that text. The annotation remains under **Reader settings** → **Annotations** so it
+can be reviewed or removed. Clearing site data or deleting the imported book removes its
+annotations.
 
 ## Installation or offline mode fails
 
