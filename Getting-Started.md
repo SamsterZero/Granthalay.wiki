@@ -31,8 +31,8 @@ for current path limitations.
 ## Keep notes while reading
 
 The reader can save bookmarks and selected-text highlights locally. Use the bookmark button in the
-reader header to save the current location, then open **Reader settings** and use the **Annotations**
-tab to return to or remove saved items. See
+reader header to save the current location, then open the **Reader settings** pop-up and use the
+**Annotations** tab to return to or remove saved items. See
 [Reading Books](Reading-Books#bookmarks-and-highlights) for the complete interaction and storage
 behavior.
 
