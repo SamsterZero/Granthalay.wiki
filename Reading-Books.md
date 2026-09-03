@@ -26,8 +26,7 @@ browser and can be reset to the global defaults configured from the library.
 
 ## Bookmarks and highlights
 
-- Open **Reader settings**, choose **Annotations**, and use the bookmark action to save or remove the
-  current location.
+- Use the bookmark button in the reader header to save or remove the current location.
 - Select text in the reading area, then choose the contextual **Highlight** action beside the
   selection.
 - Use the annotation list in that tab to revisit or remove saved bookmarks and highlights.
