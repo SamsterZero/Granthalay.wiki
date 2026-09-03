@@ -36,9 +36,10 @@ reader header to save the current location, then open the **Reader settings** po
 [Reading Books](Reading-Books#bookmarks-and-highlights) for the complete interaction and storage
 behavior.
 
-The library bottom app bar has **Library**, **Annotations**, and **Settings** destinations.
-Annotations shows saved bookmarks and highlights across every local book, identifies the book for
-each item, and opens the selected passage in the reader. Settings opens the global reading defaults.
+The bottom app bar has **Library**, **Annotations**, and **Settings** destinations. Annotations opens
+a dedicated responsive page of saved bookmarks and highlights across every local book. Filter the
+page by annotation type, open a selected passage in the reader, or remove it. Settings opens the
+global reading defaults.
 
 ## Back up your books
 
